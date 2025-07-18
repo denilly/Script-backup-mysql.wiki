@@ -18,7 +18,7 @@
 <p>Gera automaticamente <strong>checksum SHA256</strong> para cada dump.</p>
 </li>
 <li>
-<p>Opcionalmente <strong>compacta</strong> o backup em <code inline="">.tar.bz2</code>.</p>
+<p>Opcionalmente <strong>compacta</strong> o backup em <code inline="">.tar.zst</code>.</p>
 </li>
 </ul>
 <h3>✅ Verificação de integridade</h3>
@@ -88,7 +88,7 @@
 <p><code inline="">tar</code></p>
 </li>
 <li>
-<p><code inline="">bzip2</code></p>
+<p><code inline="">zstd</code></p>
 </li>
 </ul>
 </li>
@@ -152,7 +152,7 @@ Opção | Descrição
 -d, --database <nome> | Backup de banco específico
 -t, --table <tabela> | Backup de tabela específica (requer -d)
 -o, --output <diretório> | Define diretório de destino
--c, --compress | Compacta o backup em .tar.bz2
+-c, --compress | Compacta o backup em .tar.zst
 -r, --remove <dias> | Remove backups com mais de N dias
 -v, --verify | Verifica integridade de um backup
 -C, --check | Checa pré-requisitos
